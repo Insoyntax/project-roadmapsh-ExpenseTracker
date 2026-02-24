@@ -2,6 +2,8 @@
 
 A lightweight Command Line Interface (CLI) application built with Python to help you track your daily expenses efficiently.
 
+This project is part of the [roadmap.sh](https://roadmap.sh/projects/expense-tracker) projects library.
+
 ## Project Page
 
 [https://github.com/Insoyntax/project-roadmapsh-ExpenseTracker](https://github.com/Insoyntax/project-roadmapsh-ExpenseTracker)
@@ -61,3 +63,7 @@ python expense_tracker.py summary --month 8
 ## Data Storage
 
 Expenses are automatically saved to `expenses.json` in the project directory.
+
+---
+
+_Developed as a learning project following the [roadmap.sh Expense Tracker](https://roadmap.sh/projects/expense-tracker) challenge._
